@@ -1,5 +1,3 @@
-Welcome to the www.ruby-lang.org wiki!
-
 ## Want to contribute?
 
 Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the edition does not take place on the website itself, but here, on Github. If you don't know much about git, head to the [official website](http://git-scm.com/) or the very good and to-the-point [Github help](http://help.github.com/).

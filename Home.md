@@ -7,7 +7,7 @@ If there is something you want to edit, the process is rather simple. **First, c
 **Simple edits may be performed directly on Github**, using the "Edit" button while browsing the file you want to edit:
 
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
-* browse the files to display the one you want to edit (a description of the project structure is available [here](Structure))
+* browse the files to display the one you want to edit (a description of the project structure is available [here](wiki/Structure))
 * click on "Edit" and make your changes
 * When everything looks fine, click the "Propose File Change" button
 * Provide a good rational for your request, and click on "Send Pull Request" to complete the process

@@ -8,7 +8,7 @@ The overhaul process is fairly straightforward:
 2. propose your change here
 3. wait for review and approval
 
-The website is updated on a regular basis and your edits will show up when a new [[deployment]] occurs.
+The website is updated on a regular basis and your edits will show up when a [[team member|Team]] triggers a new [[deployment]].
 
 ## How to contribute
 

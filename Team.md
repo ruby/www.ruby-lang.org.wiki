@@ -8,4 +8,4 @@ A few members have Read+Write access and a SSH access to the production server:
 * [postmodern](https://github.com/postmodern)
 * [stomar](https://github.com/stomar) (Marcus Stollsteimer)
 
-Those are the one able to deploy the website.
+Those are the one able to [deploy the website](Deployment).

@@ -1,4 +1,8 @@
+## Contributors
+
 A list of contributors is available on the [dedicated page](https://github.com/ruby/www.ruby-lang.org/contributors).
+
+## Editorial team
 
 A few members have Read+Write access and a SSH access to the production server:
 
@@ -9,3 +13,9 @@ A few members have Read+Write access and a SSH access to the production server:
 * [stomar](https://github.com/stomar) (Marcus Stollsteimer)
 
 Those are the one able to [deploy the website](Deployment).
+
+## i18n maintainers
+
+Each language is supervised by a dedicated team of at least 2 members. They will most likely be the ones reviewing the localized pull-requests and are in charge of monitoring the website to keep their section in sync with the English (the "master" one), updating the content, translating the news items… This is a long-run position: if you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
+
+* French: [chikamichi](https://github.com/nono), [nono](https://github.com/nono)

@@ -4,7 +4,7 @@ A list of contributors is available on the [dedicated page](https://github.com/r
 
 ## Editorial team
 
-A few members have Read+Write access and a SSH access to the production server:
+A few [members of the Ruby organization](https://github.com/ruby?tab=members) on Github have both full Read+Write access to this repository and SSH access to the production server:
 
 * [hsbt](https://github.com/hsbt) (Hiroshi Shibata, Japan)
 * [JEG2](https://github.com/JEG2) (James Edward Gray II, United States)

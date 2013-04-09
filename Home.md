@@ -4,9 +4,9 @@ Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the edi
 
 The overhaul process is fairly straightforward:
 
-* find something to edit/fix/update
-* propose your change here
-* wait for review and approval
+1. find something to edit/fix/update
+2. propose your change here
+3. wait for review and approval
 
 The website is updated on a regular basis and your edits will show up when a new [[deployment]] occurs.
 

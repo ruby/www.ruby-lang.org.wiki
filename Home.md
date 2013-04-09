@@ -7,12 +7,12 @@ If there is something you want to edit, the process is rather simple. **First, c
 **Simple edits may be performed directly on Github**, using the "Edit" button while browsing the file you want to edit:
 
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
-* browse the files to display the one you want to edit (a description of the project structure is available [here](wiki/Structure))
+* browse the files to display the one you want to edit (a description of the project structure is available [[here|Structure]]
 * click on "Edit" and make your changes
 * When everything looks fine, click the "Propose File Change" button
 * Provide a good rational for your request, and click on "Send Pull Request" to complete the process
 
-A new [pull-request](https://help.github.com/articles/using-pull-requests) will be created with your changes. A member of [the editorial team](wiki/Team) will review your request and eventually merge the edits in if all is good. If not, you will most likely receive some insights through a comment on your pull-request and will be automatically notified.
+A new [pull-request](https://help.github.com/articles/using-pull-requests) will be created with your changes. A member of [[the editorial team|Team]] will review your request and eventually merge the edits in if all is good. If not, you will most likely receive some insights through a comment on your pull-request and will be automatically notified.
 
 If you plan to perform regular and/or large-scale edits, **you may want to clone the repository on your local machine** instead:
 
@@ -20,3 +20,9 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 * follow the instruction on the README (`git clone` and installation guidelines)
 * Make your changes
 * Follow the Github guide on [pull-request](https://help.github.com/articles/using-pull-requests) to create a new request
+
+## Insights
+
+* [[Structure]]
+* [[Team]]
+* [[Deployment]]

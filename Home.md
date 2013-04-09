@@ -1,6 +1,16 @@
-## Want to contribute?
+## Want to contribute? Read this first :)
 
 Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the edition does not take place on the website itself, but here, on Github. If you don't know much about git, head to the [official website](http://git-scm.com/) or the very good and to-the-point [Github help](http://help.github.com/).
+
+The overhaul process is fairly straightforward:
+
+* find something to edit/fix/update
+* propose your change here
+* wait for review and approval
+
+The website is updated on a regular basis and your edits will show up when a new [[deployment]] occurs.
+
+## How to contribute
 
 If there is something you want to edit, the process is rather simple. **First, create a Github account and log in**. Then, it depends on whether you want to do a quick edit or something more involved.
 

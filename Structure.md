@@ -6,4 +6,4 @@ As ruby-lang.org is an international website available in several languages, sup
 
 Each language is namespaced under its matching directory: Japanese version is available under `/ja`, English under `en`, and so on.
 
-Within a lang directory lies a mix of .html and .yml file. Each lang directory mimics the structure of the `/en` "master" directory, which enforces naming and path conventions.
+Within a lang directory lies a mix of .html and .yml files. Each lang directory mimics the structure of the `/en` "master" directory, which enforces naming and path conventions. The sub-directories map directly to URLs.

@@ -1,0 +1,1 @@
+Welcome to the www.ruby-lang.org wiki!

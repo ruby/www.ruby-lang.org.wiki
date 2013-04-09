@@ -12,7 +12,7 @@ If there is something you want to edit, the process is rather simple. **First, c
 * browse the files to display the one you want to edit (a description of the project structure is available [here](Structure))
 * click on "Edit" and make your changes
 * When everything looks fine, click the "Propose File Change" button
-* Provide a good rational for your request, and click on the last submit button to complete the request
+* Provide a good rational for your request, and click on "Send Pull Request" to complete the process
 
 A new [pull-request](https://help.github.com/articles/using-pull-requests) will be created with your changes. A member of the [editorial team](Team) will review your request and eventually merge the edits in if all is good. If not, you will most likely receive some insights through a comment on your pull-request and will be automatically notified.
 

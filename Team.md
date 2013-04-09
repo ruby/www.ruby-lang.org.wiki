@@ -12,7 +12,7 @@ A few members have Read+Write access and a SSH access to the production server:
 * [postmodern](https://github.com/postmodern)
 * [stomar](https://github.com/stomar) (Marcus Stollsteimer)
 
-Those are the one able to [deploy the website](Deployment).
+They are the one able to [deploy the website](Deployment).
 
 ## i18n maintainers
 

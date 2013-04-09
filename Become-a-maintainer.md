@@ -9,4 +9,4 @@ This a long-run, volunteer position with a few requirements. Would you be:
 
 then you may be a good fit :) Please consider applying with your rational by [creating a new issue](https://github.com/ruby/www.ruby-lang.org/issues/new), here, on this project.
 
-When considering bootstrapping a new language, please keep in mind you must be at least 2 editors, willing to back the section in the long-term.
+When considering bootstrapping a new language, please keep in mind you must be at least 2 editors, willing to back the section in the long-term. Otherwise, consider contributing every once in a while, this is fine too! 

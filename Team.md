@@ -9,7 +9,7 @@ A few [members of the Ruby organization](https://github.com/ruby?tab=members) on
 * [hsbt](https://github.com/hsbt) (Hiroshi Shibata, Japan)
 * [JEG2](https://github.com/JEG2) (James Edward Gray II, United States)
 * [chikamichi](https://github.com/chikamichi) (Jean-Denis Vauguet, France)
-* [postmodern](https://github.com/postmodern)
+* [postmodern](https://github.com/postmodern) (Hal Brodigan, United States)
 * [stomar](https://github.com/stomar) (Marcus Stollsteimer, Germany)
 
 They are the one able to [deploy the website](Deployment).

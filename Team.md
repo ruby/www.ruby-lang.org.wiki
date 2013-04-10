@@ -12,11 +12,13 @@ A few [members of the Ruby organization](https://github.com/ruby?tab=members) on
 * [postmodern](https://github.com/postmodern) (Hal Brodigan, United States)
 * [stomar](https://github.com/stomar) (Marcus Stollsteimer, Germany)
 
-They are the one able to [deploy the website](Deployment).
+They are the ones able to [deploy the website](Deployment).
 
 ## i18n maintainers
 
-Each language is supervised by a dedicated team of at least 2 members. They will most likely be the ones reviewing the localized pull-requests and are in charge of monitoring the website to keep their section in sync with the English (the "master" one), updating the content, translating the news items… This is a long-run position: if you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
+Each language is supervised by a dedicated team of at least 2 members or "maintainers". They will most likely be the ones reviewing the localized pull-requests, and they are in charge of monitoring the website to keep their section in sync with the English (which acts as the "master" one): updating the content, translating news items…
+
+This is a long-run position. If you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
 
 * French: [chikamichi](https://github.com/nono), [nono](https://github.com/nono)
 

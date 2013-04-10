@@ -19,3 +19,7 @@ They are the one able to [deploy the website](Deployment).
 Each language is supervised by a dedicated team of at least 2 members. They will most likely be the ones reviewing the localized pull-requests and are in charge of monitoring the website to keep their section in sync with the English (the "master" one), updating the content, translating the news items… This is a long-run position: if you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
 
 * French: [chikamichi](https://github.com/nono), [nono](https://github.com/nono)
+
+## Identity Team
+
+The prior, [Radiant](http://radiantcms.org/)-based version of the website was created by the so-called [Ruby Identity Team](http://rubyidentity.org/).

@@ -31,6 +31,28 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 * Make your changes [on a topic branch](http://git-scm.com/book/en/Git-Branching-Branching-Workflows#Topic-Branches), using [maintainer-friendly policies](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project)
 * Follow the Github guide on [pull-request](https://help.github.com/articles/using-pull-requests) to create a new request
 
+## Some conventions and guidelines
+
+### Commit messages
+
+Please mention the affected translation in the commit message.
+Examples:
+- `"Fix typo on en/about"`
+- `"Add latest news posts (de)"`
+
+### Corrections on translated site
+
+When you find an error on a translated site that is not language specific
+--like for example a typo in a code snippet-- consider opening an issue
+or pull request for the English site, that essentially serves as "master"
+for the various translations.
+
+### Note for translators
+
+When translating pages and news posts the directory structure and filenames
+of the English site should be kept.
+This makes it easier to find and compare corresponding pages and news posts.
+
 ## Insights
 
 * [[Structure]]

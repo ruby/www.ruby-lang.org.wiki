@@ -1,10 +1,21 @@
 ## Contributors
 
+Anyone can contribute to the website, using pull requests. Be bold!
+
 A list of contributors is available on the [dedicated page](https://github.com/ruby/www.ruby-lang.org/contributors).
+
+## i18n maintainers
+
+Each language is supervised by a dedicated team of at least 2 editors or "i18n maintainers". Unlike regular contributors, they can commit directly to the repository. They will most likely be the ones reviewing the localized pull-requests from regular contributors, and they are also in charge of monitoring the website to keep their section in sync with the English one (which acts as the "master" one): updating the content, translating news items…
+
+This is a long-run position. If you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
+
+* `de` (German): [stomar](https://github.com/stomar)
+* `fr` (French): [chikamichi](https://github.com/chikamichi), [nono](https://github.com/nono)
 
 ## Editorial team
 
-A few [members of the Ruby organization](https://github.com/ruby?tab=members) on Github have both full Read+Write access to this repository and SSH access to the production server:
+A few [members of the Ruby organization](https://github.com/ruby?tab=members) on GitHub have both full Read+Write access to this repository *and* SSH access to the production server:
 
 * [hsbt](https://github.com/hsbt) (Hiroshi Shibata, Japan)
 * [JEG2](https://github.com/JEG2) (James Edward Gray II, United States)
@@ -13,15 +24,6 @@ A few [members of the Ruby organization](https://github.com/ruby?tab=members) on
 * [stomar](https://github.com/stomar) (Marcus Stollsteimer, Germany)
 
 They are the ones able to [deploy the website](Deployment).
-
-## i18n maintainers
-
-Each language is supervised by a dedicated team of at least 2 members or "maintainers". They will most likely be the ones reviewing the localized pull-requests, and they are in charge of monitoring the website to keep their section in sync with the English (which acts as the "master" one): updating the content, translating news items…
-
-This is a long-run position. If you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
-
-* `de` (German): [stomar](https://github.com/stomar)
-* `fr` (French): [chikamichi](https://github.com/chikamichi), [nono](https://github.com/nono)
 
 ## Identity Team
 

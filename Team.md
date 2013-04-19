@@ -20,7 +20,8 @@ Each language is supervised by a dedicated team of at least 2 members or "mainta
 
 This is a long-run position. If you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
 
-* French: [chikamichi](https://github.com/nono), [nono](https://github.com/nono)
+* `de` (German): [stomar](https://github.com/stomar)
+* `fr` (French): [chikamichi](https://github.com/chikamichi), [nono](https://github.com/nono)
 
 ## Identity Team
 

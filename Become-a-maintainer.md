@@ -8,7 +8,7 @@ Maintainers hence gain push rights to the repository, so that they may skip usin
 
 Each language is supervised by a team of at least 2 maintainers. *No language without such a team of dedicated editors will be featured on the production server.*
 
-This a long-run, volunteer position with a few requirements. Would you be:
+**This a long-run, volunteer position** with a few **requirements**. Would you be:
 
 * proficient in both your native language and English
 * detail-oriented
@@ -17,4 +17,4 @@ This a long-run, volunteer position with a few requirements. Would you be:
 
 then you may be a good fit :) Please consider applying with your rational by [creating a new issue](https://github.com/ruby/www.ruby-lang.org/issues/new), here, on this project.
 
-When considering bootstrapping a new language, please keep in mind you must be at least 2 editors, willing to back the section in the long-term. Otherwise, consider [contributing every once in a while](https://github.com/ruby/www.ruby-lang.org/wiki), this is fine too! 
+When considering bootstrapping a new language, please keep in mind you must be at least 2 editors, willing to back the section in the long-term. Otherwise, consider [contributing every once in a while](https://github.com/ruby/www.ruby-lang.org/wiki), this is fine too!

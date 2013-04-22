@@ -35,10 +35,13 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 
 ### Commit messages
 
-Please mention the affected translation in the commit message.
+* Commit messages must be **in English**.
+* The affected translation should be mentioned in the commit message.
+
 Examples:
-- `"Fix typo on en/about"`
-- `"Add latest news posts (de)"`
+
+* `"Fix typo on en/about"`
+* `"Add latest news posts (de)"`
 
 ### Corrections on translated site
 

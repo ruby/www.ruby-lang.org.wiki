@@ -10,8 +10,13 @@ Each language is supervised by a dedicated team of at least 2 editors or "i18n m
 
 This is a long-run position. If you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
 
-* `de` (German): [stomar](https://github.com/stomar)
+* `de` (German):
+  [bovi](https://github.com/bovi),
+  [Quintus](https://github.com/Quintus),
+  [skade](https://github.com/skade),
+  [stomar](https://github.com/stomar)
 * `fr` (French): [chikamichi](https://github.com/chikamichi), [nono](https://github.com/nono)
+* `zh_cn` (Simplified Chinese): [bovi](https://github.com/bovi)
 
 ## Editorial team
 

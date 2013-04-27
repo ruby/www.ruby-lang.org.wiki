@@ -56,6 +56,12 @@ When translating pages and news posts the directory structure and filenames
 of the English site should be kept.
 This makes it easier to find and compare corresponding pages and news posts.
 
+## Note for maintainers
+
+When reviewing issues or pull requests, maintainers should examine whether
+the reported problem applies to their language only, or to all translations,
+or also to the `en` or `ja` versions, and act accordingly.
+
 ## Insights
 
 * [[Structure]]

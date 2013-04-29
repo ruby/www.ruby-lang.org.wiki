@@ -2,7 +2,7 @@
 
 Anyone can contribute to the website, using pull requests. Be bold!
 
-A list of contributors is available on the [dedicated page](https://github.com/ruby/www.ruby-lang.org/contributors).
+A list of contributors is available on the [dedicated page](https://github.com/ruby/www.ruby-lang.org/contributors). You can get in touch with some of them joining the `#ruby-lang.org` IRC channel on the Freenode network.
 
 ## i18n maintainers
 

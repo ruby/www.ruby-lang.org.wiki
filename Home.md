@@ -56,11 +56,33 @@ When translating pages and news posts the directory structure and filenames
 of the English site should be kept.
 This makes it easier to find and compare corresponding pages and news posts.
 
-### Note for maintainers
+So, simply copy the original page or post to the corresponding directory
+for your language and start translating!
+
+Posts are located in the `news/_posts/` directory of the respective language.
+
+### Notes for maintainers
+
+#### Issues and pull requests
 
 When reviewing issues or pull requests, maintainers should examine whether
 the reported problem applies to their language only, or to all translations,
 or also to the `en` or `ja` versions, and act accordingly.
+
+#### Creating a new post
+
+To create a new post, use e.g.
+
+``` sh
+rake new_post:en
+```
+
+which will create a template for a news post for `en`.
+Then rename the file to contain an appropriate title
+(but do not change the date part) and start typing!
+
+**Note:** For translations you should simply copy the original post
+to the appropriate directory, keeping the filename.
 
 ## Insights
 

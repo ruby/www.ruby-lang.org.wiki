@@ -55,13 +55,24 @@ for the various translations.
 When translating pages and news posts the directory structure and filenames
 of the English site should be kept.
 This makes it easier to find and compare corresponding pages and news posts.
+(Posts are located in the `news/_posts/` directory of the respective
+language.)
 
 So, simply copy the original page or post to the corresponding directory
 for your language and start translating!
 
-Posts are located in the `news/_posts/` directory of the respective language.
+Note: Do not change the original author and publication date in the front matter,
+but remember to set the `lang` variable to the correct language code.
 
 ### Notes for maintainers
+
+#### Branches and merging
+
+Use feature branches.
+
+Do never merge the modified master branch into your feature branch.
+Merge your feature branch into master (possibly after rebasing it onto
+master).
 
 #### Issues and pull requests
 

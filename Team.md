@@ -6,7 +6,7 @@ A list of contributors is available on the [dedicated page](https://github.com/r
 
 ## i18n maintainers
 
-Each language is supervised by a dedicated team of at least 2 editors or "i18n maintainers". Unlike regular contributors, they can commit directly to the repository. They will most likely be the ones reviewing the localized pull-requests from regular contributors, and they are also in charge of monitoring the website to keep their section in sync with the English one (which acts as the "master" one): updating the content, translating news items…
+Each language is supervised by a dedicated team of at least 2 editors or "i18n maintainers". Unlike regular contributors, they can commit directly to the repository, bypassing pull-requests. They will most likely be the ones reviewing the localized pull-requests from regular contributors, and they are also in charge of monitoring the website to keep their section in sync with the English one (which acts as the "master" one): updating the content, translating news items…
 
 This is a long-run position. If you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
 
@@ -15,8 +15,11 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [Quintus](https://github.com/Quintus),
   [skade](https://github.com/skade),
   [stomar](https://github.com/stomar)
-* `fr` (French): [chikamichi](https://github.com/chikamichi), [nono](https://github.com/nono)
-* `zh_cn` (Simplified Chinese): [bovi](https://github.com/bovi)
+* `fr` (French):
+  [chikamichi](https://github.com/chikamichi),
+  [nono](https://github.com/nono)
+* `zh_cn` (Simplified Chinese):
+  [bovi](https://github.com/bovi)
 
 ## Editorial team
 

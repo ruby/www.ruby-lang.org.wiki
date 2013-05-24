@@ -95,6 +95,10 @@ Then rename the file to contain an appropriate title
 **Note:** For translations you should simply copy the original post
 to the appropriate directory, keeping the filename.
 
+#### How to get analytics account.
+
+If you hope to get to permission of google analytics in ruby-lang.org, you can create issue and mention to @hsbt.
+
 ## Insights
 
 * [[Structure]]

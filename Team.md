@@ -17,6 +17,8 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [Quintus](https://github.com/Quintus),
   [skade](https://github.com/skade),
   [stomar](https://github.com/stomar)
+* `es` (Spanish):
+  [vic](https://github.com/vic)
 * `fr` (French):
   [chikamichi](https://github.com/chikamichi),
   [nono](https://github.com/nono)

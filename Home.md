@@ -1,3 +1,5 @@
+Welcome! This wiki serves as the documentation for this project. You may also join Freenode#ruby-lang.org on IRC.
+
 ## Want to contribute? Read this first :)
 
 Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the edition does not take place on the website itself, but here, on Github. If you don't know much about git, head to the [official website](http://git-scm.com/) or the very good and to-the-point [Github help](http://help.github.com/).

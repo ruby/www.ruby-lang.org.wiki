@@ -20,7 +20,8 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [nono](https://github.com/nono)
 * `zh_cn` (Simplified Chinese):
   [AndorChen](https://github.com/andorchen),
-  [bovi](https://github.com/bovi)
+  [bovi](https://github.com/bovi),
+  [yukang](https://github.com/chenyukang)
 
 ## Editorial team
 

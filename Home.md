@@ -71,6 +71,8 @@ for your language and start translating!
 
 Use feature branches.
 
+Preview your changes before merging (`bundle exec rake preview`).
+
 Do never merge the modified master branch into your feature branch.
 Merge your feature branch into master (possibly after rebasing it onto
 master).

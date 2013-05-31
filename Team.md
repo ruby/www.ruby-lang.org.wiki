@@ -23,14 +23,16 @@ This is a long-run position. If you think you would be a good fit for the job, p
 * `fr` (French):
   [chikamichi](https://github.com/chikamichi),
   [nono](https://github.com/nono)
-* `zh_cn` (Simplified Chinese):
-  [AndorChen](https://github.com/andorchen),
-  [bovi](https://github.com/bovi),
-  [yukang](https://github.com/chenyukang)
 * `it` (Italian):
   [hagarelvikingo](https://github.com/hagarelvikingo)
 * `ja` (Japanese):
   [tkhr](https://github.com/tkhr)
+* `pt` (Portuguese):
+  [fuadsaud](https://github.com/fuadsaud)
+* `zh_cn` (Simplified Chinese):
+  [AndorChen](https://github.com/andorchen),
+  [bovi](https://github.com/bovi),
+  [yukang](https://github.com/chenyukang)
 
 ## Editorial team
 

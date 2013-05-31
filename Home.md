@@ -74,6 +74,12 @@ Do never merge the modified master branch into your feature branch.
 Merge your feature branch into master (possibly after rebasing it onto
 master).
 
+And remember to always fetch the most recent changes from the remote
+master branch before merging.
+
+If you are not sure about your changes, you can also push your feature
+branch and open a pull request for discussion.
+
 #### Issues and pull requests
 
 When reviewing issues or pull requests, maintainers should examine whether
@@ -97,7 +103,8 @@ to the appropriate directory, keeping the filename.
 
 #### How to get analytics account.
 
-If you hope to get to permission of google analytics in ruby-lang.org, you can create issue and mention to @hsbt.
+If you hope to get permission to access google analytics of ruby-lang.org,
+you can create an issue and mention to @hsbt.
 
 ## Insights
 

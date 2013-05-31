@@ -22,6 +22,8 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [AndorChen](https://github.com/andorchen),
   [bovi](https://github.com/bovi),
   [yukang](https://github.com/chenyukang)
+* `it` (Italian):
+  [hagarelvikingo](https://github.com/hagarelvikingo)
 
 ## Editorial team
 

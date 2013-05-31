@@ -50,7 +50,7 @@ When you find an error on a translated site that is not language specific
 or pull request for the English site, that essentially serves as "master"
 for the various translations.
 
-### Note for translators
+### Notes for translators
 
 When translating pages and news posts the directory structure and filenames
 of the English site should be kept.
@@ -61,8 +61,9 @@ language.)
 So, simply copy the original page or post to the corresponding directory
 for your language and start translating!
 
-Note: Do not change the original author and publication date in the front matter,
-but remember to set the `lang` variable to the correct language code.
+* Keep the original filename.
+* Keep the original author and publication date in the front matter.
+* Remember to set the `lang` variable to the correct language code.
 
 ### Notes for maintainers
 

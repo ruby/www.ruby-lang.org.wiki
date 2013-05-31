@@ -10,6 +10,8 @@ Each language is supervised by a dedicated team of at least 2 editors or "i18n m
 
 This is a long-run position. If you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
 
+* `bg` (Bulgarian):
+  [mytrile](https://github.com/mytrile)
 * `de` (German):
   [bovi](https://github.com/bovi),
   [Quintus](https://github.com/Quintus),

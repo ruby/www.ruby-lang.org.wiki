@@ -4,7 +4,7 @@ Welcome! This wiki serves as the documentation for this project. You may also jo
 
 Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the editing does not take place on the website itself, but here, on Github. If you don't know much about git, head to the [official website](http://git-scm.com/) or the very good and to-the-point [Github help](http://help.github.com/).
 
-The overall process is fairly straightforward:
+Making changes is easy:
 
 1. find something to edit/fix/update
 2. propose your change here

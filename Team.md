@@ -29,6 +29,8 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [tkhr](https://github.com/tkhr)
 * `pt` (Portuguese):
   [fuadsaud](https://github.com/fuadsaud)
+* `pl` (Polish):
+  [crabonature](https://github.com/crabonature)
 * `zh_cn` (Simplified Chinese):
   [AndorChen](https://github.com/andorchen),
   [bovi](https://github.com/bovi),

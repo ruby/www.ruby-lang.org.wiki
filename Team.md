@@ -27,7 +27,7 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [hagarelvikingo](https://github.com/hagarelvikingo)
 * `ja` (Japanese):
   [tkhr](https://github.com/tkhr)
-* `pt_br` (Portuguese):
+* `pt_br` (Brazilian Portuguese):
   [fuadsaud](https://github.com/fuadsaud)
 * `pl` (Polish):
   [crabonature](https://github.com/crabonature)

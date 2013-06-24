@@ -31,6 +31,8 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [fuadsaud](https://github.com/fuadsaud)
 * `pl` (Polish):
   [crabonature](https://github.com/crabonature)
+* `ru` (Russian):
+  [gazay](https://github.com/gazay)
 * `zh_cn` (Simplified Chinese):
   [AndorChen](https://github.com/andorchen),
   [bovi](https://github.com/bovi),

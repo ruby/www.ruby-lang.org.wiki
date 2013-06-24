@@ -23,6 +23,8 @@ This is a long-run position. If you think you would be a good fit for the job, p
 * `fr` (French):
   [chikamichi](https://github.com/chikamichi),
   [nono](https://github.com/nono)
+* `id` (Bahasa Indonesia)
+  [gozali](https://github.com/gozali)
 * `it` (Italian):
   [hagarelvikingo](https://github.com/hagarelvikingo)
 * `ja` (Japanese):

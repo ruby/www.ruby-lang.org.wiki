@@ -18,6 +18,7 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [skade](https://github.com/skade),
   [stomar](https://github.com/stomar)
 * `es` (Spanish):
+  [dabit](https://github.com/dabit)
   [vic](https://github.com/vic),
   [hagarelvikingo](https://github.com/hagarelvikingo)
 * `fr` (French):

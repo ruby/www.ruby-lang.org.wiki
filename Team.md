@@ -45,6 +45,7 @@ This is a long-run position. If you think you would be a good fit for the job, p
   [yukang](https://github.com/chenyukang)
 * `zh_tw` (Traditional Chinese):
   [JuanitoFatas](https://github.com/JuanitoFatas)
+
 ## Editorial team
 
 A few [members of the Ruby organization](https://github.com/ruby?tab=members) on GitHub have both full Read+Write access to this repository *and* SSH access to the production server:

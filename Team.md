@@ -30,7 +30,7 @@ This is a long-run position. If you think you would be a good fit for the job, p
 * `it` (Italian):
   [hagarelvikingo](https://github.com/hagarelvikingo)
 * `ja` (Japanese):
-  [tkhr](https://github.com/tkhr)
+  [take](https://github.com/take)
 * `pt_br` (Brazilian Portuguese):
   [fuadsaud](https://github.com/fuadsaud)
 * `pl` (Polish):

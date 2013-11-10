@@ -2,15 +2,16 @@ Welcome! This wiki serves as the documentation for this project. You may also jo
 
 ## Want to contribute? Read this first :)
 
-Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the editing does not take place on the website itself, but here, on Github. If you don't know much about git, head to the [official website](http://git-scm.com/) or the very good and to-the-point [Github help](http://help.github.com/).
+Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the editing does not take place on the website itself, but here, on Github. If you don't know about Git, head to [Git's official website](http://git-scm.com/) or consult the very good and to-the-point [Github help on Git](http://help.github.com/).
 
-Making changes is easy:
+Making changes to ruby-lang.org is easy:
 
-1. find something to edit/fix/update
-2. propose your change here
-3. wait for review and approval
+1. **find** something to add/fix/update
+2. **propose** your change here (more on this below)
+3. **wait** for review and approval
+4. **enjoy!**
 
-The website is updated on a regular basis and your edits will show up when a [[team member|Team]] triggers a new [[deployment]].
+The website is updated on a regular basis: your approved edits will show up when a [[team member|Team]] triggers a new [[deployment]] (usually right after the edits have been approved).
 
 ## How to contribute
 

@@ -29,7 +29,7 @@ If there is something you want to edit, the process is rather simple. **First, c
 
 A new [pull-request](https://help.github.com/articles/using-pull-requests) will be created with your changes. A member of [[the editorial team|Team]] will review your request and eventually merge the edits in if all is good. If not, you will most likely receive some insights through a comment on your pull-request and will be automatically notified.
 
-### The long-standing way
+### The long-standing reliable pro-git way
 
 If you plan to perform regular and/or large-scale edits, **you may want to clone the repository on your local machine** instead, so that you can work and preview on your local machine before proposing changes. Here's the process:
 

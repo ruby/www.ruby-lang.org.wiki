@@ -31,7 +31,7 @@ A new [pull-request](https://help.github.com/articles/using-pull-requests) will 
 
 ### Using the CLI
 
-If you plan to perform regular and/or large-scale edits, **you may want to clone the repository on your local machine** instead, so that you can work and preview on your local machine before proposing changes. Here's the process:
+If you plan to perform regular and/or large-scale edits, **you may want to clone the repository** instead, so that you can work and preview on your local machine before proposing changes. Here's the process:
 
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
 * follow the instruction on the README (`git clone` and installation guidelines)

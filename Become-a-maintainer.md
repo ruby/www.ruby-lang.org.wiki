@@ -1,3 +1,5 @@
+*Reminder: the English version serves as the master one.*
+
 i18n maintainers are responsible for:
 
 * coordinating the continuous update process of a specific localized version of the website

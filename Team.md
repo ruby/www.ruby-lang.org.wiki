@@ -10,7 +10,7 @@ Each language is supervised by a dedicated team of at least 2 editors or "i18n m
 
 They will most likely be the ones reviewing the localized pull-requests from regular contributors. They are also in charge of monitoring the website to keep their section in sync with the English, master one: updating the content, translating news items…
 
-**This is a long-run position**. If you think you would be a good fit for the job, please read [[Become a maintainer]] before applying.
+**This is a long-run position**. If you think you would be a good fit for the job, please read "[[Become a maintainer]]" and apply.
 
 * `bg` (Bulgarian):
   [mytrile](https://github.com/mytrile)

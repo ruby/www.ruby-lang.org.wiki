@@ -17,6 +17,8 @@ The website is updated on a regular basis: your approved edits will show up when
 
 If there is something you want to edit, the process is rather simple. **First, create a Github account and log in**. Then, it depends on whether you want to do a quick edit or something more involved.
 
+### The quick way
+
 **Simple edits may be performed directly on Github**, using the "Edit" button while browsing the file you want to edit:
 
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
@@ -27,31 +29,36 @@ If there is something you want to edit, the process is rather simple. **First, c
 
 A new [pull-request](https://help.github.com/articles/using-pull-requests) will be created with your changes. A member of [[the editorial team|Team]] will review your request and eventually merge the edits in if all is good. If not, you will most likely receive some insights through a comment on your pull-request and will be automatically notified.
 
-If you plan to perform regular and/or large-scale edits, **you may want to clone the repository on your local machine** instead:
+## The long-standing way
+
+If you plan to perform regular and/or large-scale edits, **you may want to clone the repository on your local machine** instead, so that you can work and preview on your local machine before proposing changes. Here's the process:
 
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
 * follow the instruction on the README (`git clone` and installation guidelines)
 * Make your changes [on a topic branch](http://git-scm.com/book/en/Git-Branching-Branching-Workflows#Topic-Branches), using [maintainer-friendly policies](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project)
 * Follow the Github guide on [pull-request](https://help.github.com/articles/using-pull-requests) to create a new request
 
-## Some conventions and guidelines
+## Guidelines for contributors
 
 ### Commit messages
 
-* Commit messages must be **in English**.
-* The affected translation should be mentioned in the commit message.
+* Commit messages **must** be **in English**.
+* The affected translation **should** be mentioned in the commit message (especially true for news).
 
 Examples:
 
-* `"Fix typo on en/about"`
-* `"Add latest news posts (de)"`
+* `"Fix for a typo on en/about"`
+* `"Added latest news posts (de)"`
 
 ### Corrections on translated site
 
+"Translated site" means, a version other than the mainstream English one.
+
 When you find an error on a translated site that is not language specific
---like for example a typo in a code snippet-- consider opening an issue
-or pull request for the English site, that essentially serves as "master"
-for the various translations.
+--like, say, a typo in a code snippet-- consider opening an issue
+or pull request for the English site, that will essentially serve as the
+"master" issue for the various translations. Using checkboxes for languages
+and notifying lang maintainers is a good way to go.
 
 ### Notes for translators
 

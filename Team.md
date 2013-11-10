@@ -6,9 +6,11 @@ A list of contributors is available on the [dedicated page](https://github.com/r
 
 ## i18n maintainers
 
-Each language is supervised by a dedicated team of at least 2 editors or "i18n maintainers". Unlike regular contributors, they can commit directly to the repository, bypassing pull-requests. They will most likely be the ones reviewing the localized pull-requests from regular contributors, and they are also in charge of monitoring the website to keep their section in sync with the English one (which acts as the "master" one): updating the content, translating news items…
+Each language is supervised by a dedicated team of at least 2 editors or "i18n maintainers". Unlike regular contributors, they can commit directly to the repository, bypassing pull-requests (although this is not always advisable).
 
-This is a long-run position. If you think you would be a good fit for the job, please consider [[applying|Become a maintainer]].
+They will most likely be the ones reviewing the localized pull-requests from regular contributors. They are also in charge of monitoring the website to keep their section in sync with the English, master one: updating the content, translating news items…
+
+**This is a long-run position**. If you think you would be a good fit for the job, please read [[applying|Become a maintainer]] before applying.
 
 * `bg` (Bulgarian):
   [mytrile](https://github.com/mytrile)

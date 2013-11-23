@@ -1,4 +1,4 @@
-*Reminder: the English version of ruby-lange serves as the master one. I18n is thus based on the English content.*
+*Reminder: the English version of ruby-lang serves as the master one. I18n is thus based on the English content.*
 
 I18n maintainers are responsible for:
 

@@ -49,7 +49,7 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [bovi](https://github.com/bovi),
   [yukang](https://github.com/chenyukang)
 * `zh_tw` (Traditional Chinese):
-  [JuanitoFatas](https://github.com/JuanitoFatas)
+  [Juanito Fatas](https://github.com/JuanitoFatas)
 
 ## Editorial team
 

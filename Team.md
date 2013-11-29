@@ -30,7 +30,10 @@ They will most likely be the ones reviewing the localized pull-requests from reg
 * `id` (Bahasa Indonesia)
   [gozali](https://github.com/gozali)
 * `it` (Italian):
-  [hagarelvikingo](https://github.com/hagarelvikingo)
+  [alepore](https://github.com/alepore),
+  [kennyadsl](https://github.com/kennyadsl),
+  [mtylty](https://github.com/mtylty),
+  [AlessioRocco](https://github.com/alessiorocco)
 * `ja` (Japanese):
   [take](https://github.com/take)
 * `pt_br` (Brazilian Portuguese):

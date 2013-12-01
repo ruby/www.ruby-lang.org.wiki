@@ -11,8 +11,8 @@ Well, I18n maintainers are responsible for:
 
 Reactivity is a key factor here:
 
-* contributors may submit pull requests from time to time
-* *maintainers* are willing to provide continuous service.
+* contributors may submit pull requests from time to time…
+* whereas *maintainers* are willing to provide continuous service.
 
 I18n maintainers gain push rights to the repository, so they may skip using pull requests (for instance, when translating a news item). Using pull requests is still considered a good practice in most cases, though. I18n maintainers are not able to deploy in production.
 

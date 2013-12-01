@@ -1,12 +1,18 @@
 *Reminder: the English version of ruby-lang serves as the master one. I18n is thus based on the English content.*
 
-I18n maintainers are responsible for:
+**Why becoming a I18n maintainer?**
+
+Well, I18n maintainers are responsible for:
 
 * coordinating the *continuous* update process of a specific, localized version of the website
 * translating news items (from en/) *as quickly as possible*
-* *reviewing* pull requests, being nice and helpful to contributors
+* *reviewing* relevant pull requests
+* being nice and helpful to contributors
 
-Reactivity is a key factor here.
+Reactivity is a key factor here:
+
+* contributors may submit pull requests from time to time
+* *maintainers* are willing to provide continuous service.
 
 I18n maintainers gain push rights to the repository, so they may skip using pull requests (for instance, when translating a news item). Using pull requests is still considered a good practice in most cases, though. I18n maintainers are not able to deploy in production.
 

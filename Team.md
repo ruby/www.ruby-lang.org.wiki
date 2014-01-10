@@ -20,9 +20,10 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [skade](https://github.com/skade),
   [stomar](https://github.com/stomar)
 * `es` (Spanish):
-  [dabit](https://github.com/dabit)
+  [dabit](https://github.com/dabit),
   [vic](https://github.com/vic),
-  [hagarelvikingo](https://github.com/hagarelvikingo)
+  [hagarelvikingo](https://github.com/hagarelvikingo),
+  [soveran](https://github.com/soveran)
 * `fr` (French):
   [chikamichi](https://github.com/chikamichi),
   [nono](https://github.com/nono),

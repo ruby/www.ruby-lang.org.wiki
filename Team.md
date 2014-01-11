@@ -36,7 +36,9 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [mtylty](https://github.com/mtylty),
   [AlessioRocco](https://github.com/alessiorocco)
 * `ja` (Japanese):
-  [take](https://github.com/take)
+  [take](https://github.com/take),
+  [makimoto](https://github.com/makimoto),
+  [sorah](https://github.com/sorah)
 * `pt_br` (Brazilian Portuguese):
   [fuadsaud](https://github.com/fuadsaud)
 * `pl` (Polish):

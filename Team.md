@@ -61,6 +61,8 @@ A few [members of the Ruby organization](https://github.com/ruby?tab=members) on
 * [chikamichi](https://github.com/chikamichi) (Jean-Denis Vauguet, France)
 * [postmodern](https://github.com/postmodern) (Hal Brodigan, United States)
 * [stomar](https://github.com/stomar) (Marcus Stollsteimer, Germany)
+* [makimoto](https://github.com/makimoto) (Shimpei Makimoto, Japan)
+* [sorah](https://github.com/sorah) (Shota Fukumori (sora_h), Japan)
 
 They are the ones able to [deploy the website](Deployment).
 

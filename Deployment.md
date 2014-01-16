@@ -4,10 +4,10 @@ It is a two-head environment:
 * the production server is http://www.ruby-lang.org
 
 The staging environment is protected by htaccess (`ruby` / `vit-core`) to prevent indexing by bots. It runs on the same hardware (same bay) than the production.
+It is deployed automatically by Travis CI when commits are pushed to the master branch.
 
-Deploying ruby-lang.org is achieved by any [editorial team](Team)'s member, using a [mina](http://nadarei.co/mina/) task which publishes the `master` branch :
+Deploying www.ruby-lang.org is achieved by any [editorial team](Team)'s member, pushing it to the remote repository on Heroku.
 
 ``` sh
-mina deploy            # deploys to staging…
-mina deploy:production # makes it live!
+git push heroku # makes it live!
 ```

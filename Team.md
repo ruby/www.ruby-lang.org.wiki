@@ -39,6 +39,9 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [take](https://github.com/take),
   [makimoto](https://github.com/makimoto),
   [sorah](https://github.com/sorah)
+
+Some one-man teams are operational, for their maintainers are very active, but any help welcomed:
+
 * `pt_br` (Brazilian Portuguese):
   [fuadsaud](https://github.com/fuadsaud)
 * `pl` (Polish):

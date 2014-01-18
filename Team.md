@@ -39,6 +39,10 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [take](https://github.com/take),
   [makimoto](https://github.com/makimoto),
   [sorah](https://github.com/sorah)
+* `zh_cn` (Simplified Chinese):
+  [AndorChen](https://github.com/andorchen),
+  [bovi](https://github.com/bovi),
+  [yukang](https://github.com/chenyukang)
 
 Some one-man teams are operational, for their maintainers are very active, but any help welcomed:
 
@@ -50,10 +54,6 @@ Some one-man teams are operational, for their maintainers are very active, but a
   [gazay](https://github.com/gazay)
 * `vi` (Vietnamese):
   [joneslee85](https://github.com/joneslee85)
-* `zh_cn` (Simplified Chinese):
-  [AndorChen](https://github.com/andorchen),
-  [bovi](https://github.com/bovi),
-  [yukang](https://github.com/chenyukang)
 * `zh_tw` (Traditional Chinese):
   [Juanito Fatas](https://github.com/JuanitoFatas)
 

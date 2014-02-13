@@ -35,7 +35,7 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
 * follow the instruction on the README (`git clone` and installation guidelines)
-* Make your changes [on a topic branch](http://git-scm.com/book/en/Git-Branching-Branching-Workflows#Topic-Branches), using [maintainer-friendly policies](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project)
+* Make your changes [**on a topic branch**](http://git-scm.com/book/en/Git-Branching-Branching-Workflows#Topic-Branches), using [maintainer-friendly policies](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project)
 * Follow the Github guide on [pull-request](https://help.github.com/articles/using-pull-requests) to create a new request
 
 ## Guidelines for contributors

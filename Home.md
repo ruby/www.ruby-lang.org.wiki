@@ -43,6 +43,7 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 ### Commit messages
 
 * Commit messages **must** be in English.
+* They should be short and descriptive.
 * The affected translation **should** be mentioned in the commit message (especially true for news).
 
 Examples:

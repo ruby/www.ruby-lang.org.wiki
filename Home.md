@@ -47,7 +47,7 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 
 Examples:
 
-* `"Fix for a typo on en/about"`
+* `"Fix code example on about page (en)"`
 * `"Added latest news posts (de)"`
 
 ### Corrections on translated site

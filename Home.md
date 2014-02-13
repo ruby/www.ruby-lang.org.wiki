@@ -80,7 +80,7 @@ for your language and start translating!
 
 #### Branches and merging
 
-Use feature branches.
+**Use feature branches.**
 
 Preview your changes before merging (`bundle exec rake preview`).
 

@@ -115,6 +115,18 @@ Then rename the file to contain an appropriate title
 **Note:** For translations you should simply copy the original post
 to the appropriate directory, keeping the filename.
 
+#### Security related posts
+
+News posts about vulnerabilities and other security issues must
+be tagged in the YAML front matter like shown below,
+in order to get included in the list on the `security/` page:
+
+```
+date: ...
+tags: security
+lang: ...
+```
+
 #### How to get analytics account.
 
 If you hope to get permission to access google analytics of ruby-lang.org,

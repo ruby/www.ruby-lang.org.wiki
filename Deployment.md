@@ -1,7 +1,7 @@
 It is a two-head environment:
 
-* the "pre-prod" (staging) environment is http://staging.ruby-lang.org
-* the production server is http://www.ruby-lang.org
+* the "pre-prod" (staging) environment is https://staging.ruby-lang.org
+* the production server is https://www.ruby-lang.org
 
 The staging environment is protected by htaccess (`ruby` / `vit-core`) to prevent indexing by bots. It runs on the same hardware (same bay) than the production.
 It is deployed automatically by Travis CI when commits are pushed to the master branch.

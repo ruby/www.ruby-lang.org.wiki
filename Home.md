@@ -2,7 +2,7 @@ Welcome! This wiki serves as the documentation for this project. You may also jo
 
 ## Want to contribute? Read this first :)
 
-Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the editing does not take place on the website itself, but here, on Github. If you don't know about Git, head to [Git's official website](http://git-scm.com/) or consult the very good and to-the-point [Github help on Git](http://help.github.com/).
+Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the editing does not take place on the website itself, but here, on GitHub. If you don't know about Git, head to [Git's official website](http://git-scm.com/) or consult the very good and to-the-point [GitHub help on Git](http://help.github.com/).
 
 Making changes to ruby-lang.org is easy:
 
@@ -15,11 +15,11 @@ The website is updated on a regular basis: your approved edits will show up when
 
 ## How to contribute
 
-If there is something you want to edit, the process is rather simple. **First, create a Github account and log in**. Then, it depends on whether you want to do a quick edit or something more involved.
+If there is something you want to edit, the process is rather simple. **First, create a GitHub account and log in**. Then, it depends on whether you want to do a quick edit or something more involved.
 
 ### The quick way
 
-**Simple edits may be performed directly on Github**, using the "Edit" button while browsing the file you want to edit:
+**Simple edits may be performed directly on GitHub**, using the "Edit" button while browsing the file you want to edit:
 
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
 * browse the files to display the one you want to edit (a description of the project structure is available [[here|Structure]]
@@ -36,7 +36,7 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
 * follow the instruction on the README (`git clone` and installation guidelines)
 * Make your changes [**on a topic branch**](http://git-scm.com/book/en/Git-Branching-Branching-Workflows#Topic-Branches), using [maintainer-friendly policies](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project)
-* Follow the Github guide on [pull-request](https://help.github.com/articles/using-pull-requests) to create a new request
+* Follow the GitHub guide on [pull-request](https://help.github.com/articles/using-pull-requests) to create a new request
 
 ## Guidelines for contributors
 

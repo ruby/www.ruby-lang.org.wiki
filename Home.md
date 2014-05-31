@@ -1,21 +1,21 @@
-Welcome! This wiki serves as the documentation for this project. You may also join Freenode#ruby-lang.org on IRC.
+**Welcome! This wiki serves as the documentation for this project. You may also join Freenode#ruby-lang.org on IRC.**
 
 ## Want to contribute? Read this first :)
 
-Much like a wiki, ruby-lang.org is editable by its users. Unlike a wiki, the editing does not take place on the website itself, but here, on GitHub. If you don't know about Git, head to [Git's official website](http://git-scm.com/) or consult the very good and to-the-point [GitHub help on Git](http://help.github.com/).
+Much like a wiki, ruby-lang.org is editable by its readers. Unlike a wiki though, the editing process does not take place on the website itself; instead, it happens here, on GitHub. If you don't know about Git, head to [Git's official website](http://git-scm.com/), or consult the very apt and to-the-point [GitHub help on Git](http://help.github.com/).
 
-Making changes to ruby-lang.org is easy:
+Making changes to ruby-lang.org is quite easy:
 
 1. **find** something to add/fix/update
-2. **propose** your change here (more on this below)
-3. **wait** for review and approval
-4. **enjoy!**
+2. **propose** your change here (how exactly? See below)
+3. **wait** for a review and approval
+4. **enjoy** once your change has been deployed!
 
 The website is updated on a regular basis: your approved edits will show up when a [[team member|Team]] triggers a new [[deployment]] (usually right after the edits have been approved).
 
-## How to contribute
+## How to propose a change
 
-If there is something you want to edit, the process is rather simple. **First, create a GitHub account and log in**. Then, it depends on whether you want to do a quick edit or something more involved.
+If there is something you want to edit, the process is rather simple. **First, create a GitHub account and log in**. Then, it depends on whether you want to do a quick edit, or something more involved.
 
 ### The quick way
 
@@ -29,9 +29,9 @@ If there is something you want to edit, the process is rather simple. **First, c
 
 A new [pull-request](https://help.github.com/articles/using-pull-requests) will be created with your changes. A member of [[the editorial team|Team]] will review your request and eventually merge the edits in if all is good. If not, you will most likely receive some insights through a comment on your pull-request and will be automatically notified.
 
-### Using the CLI
+### Long-term edits
 
-If you plan to perform regular and/or large-scale edits, **you may want to clone the repository** instead, so that you can work and preview on your local machine before proposing changes. Here's the process:
+If you plan to perform regular and/or large-scale edits, **you may want to clone the repository** instead, so that you can work and preview on your local machine before submitting changes. Here's the process:
 
 * head to [the repository](https://github.com/ruby/www.ruby-lang.org) containing the website code
 * follow the instruction on the README (`git clone` and installation guidelines)
@@ -43,12 +43,12 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 ### Commit messages
 
 * Commit messages **must** be in English.
-* They should be short and descriptive.
+* They **should** be short and descriptive.
 * The affected translation **should** be mentioned in the commit message (especially true for news).
 
 Examples:
 
-* `"Fix code example on about page (en)"`
+* `"Fix code example on About page (en)"`
 * `"Added latest news posts (de)"`
 
 ### Corrections on translated site

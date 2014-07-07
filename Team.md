@@ -69,6 +69,7 @@ A few [members of the Ruby organization](https://github.com/ruby?tab=members) on
 * [makimoto](https://github.com/makimoto) (Shimpei Makimoto, Japan)
 * [sorah](https://github.com/sorah) (Shota Fukumori (sora_h), Japan)
 * [zzak](https://github.com/zzak) (Zachary Scott (zzak), USA)
+* [JuanitoFatas](https://github.com/juanitofatas) (Hsin-Hsiang Huang (juanitofatas), Taiwan)
 
 They are the ones able to [deploy the website](Deployment).
 

@@ -40,16 +40,19 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 
 ## Guidelines for contributors
 
-### Commit messages
+### Commits and commit messages
 
+* Always use **feature branches**, never commit to `master` directly.
+* Make commits of logical units. Feel free to use `git commit --amend` and repush to fix open pull requests. 
 * Commit messages **must** be in English.
-* They **should** be short and descriptive.
+* They **should** be short and descriptive. Reasoning or comments do not belong there.
 * The affected translation **should** be mentioned in the commit message (especially true for news).
 
 Examples:
 
 * `"Fix code example on About page (en)"`
-* `"Added latest news posts (de)"`
+* `"Translate latest news posts (de)"`
+* `Fix typo`
 
 ### Corrections on translated site
 
@@ -75,6 +78,7 @@ for your language and start translating!
 * Keep the original filename.
 * Keep the original author and publication date in the front matter.
 * Remember to set the `lang` variable to the correct language code.
+* Do not modify code examples (comments in code may be translated, though).
 
 ### Notes for maintainers
 

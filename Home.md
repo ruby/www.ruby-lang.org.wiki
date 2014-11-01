@@ -84,8 +84,11 @@ for your language and start translating!
 
 General hints:
 
-* Use short and descriptive filenames
-  (a good example is ```2014-10-27-ruby-2-1-4-released.md```).
+* Use short but descriptive filenames.
+
+  A good example is ```2014-10-27-ruby-2-1-4-released.md```
+  (note that the date part is obligatory).
+
 * Use absolute URLs even for internal links (because of the RSS feeds).
 
 #### Creating a new post

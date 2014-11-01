@@ -80,29 +80,13 @@ for your language and start translating!
 * Remember to set the `lang` variable to the correct language code.
 * Do not modify code examples (comments in code may be translated, though).
 
-### Notes for maintainers
+### Notes for news post authors
 
-#### Branches and merging
+General hints:
 
-**Use feature branches.**
-
-Preview your changes before merging (`bundle exec rake preview`).
-
-Do never merge the modified master branch into your feature branch.
-Merge your feature branch into master (possibly after rebasing it onto
-master).
-
-And remember to always fetch the most recent changes from the remote
-master branch before merging.
-
-If you are not sure about your changes, you can also push your feature
-branch and open a pull request for discussion.
-
-#### Issues and pull requests
-
-When reviewing issues or pull requests, maintainers should examine whether
-the reported problem applies to their language only, or to all translations,
-or also to the `en` or `ja` versions, and act accordingly.
+* Use short and descriptive filenames
+  (a good example is ```2014-10-27-ruby-2-1-4-released.md```).
+* Use absolute URLs even for internal links (because of the RSS feeds).
 
 #### Creating a new post
 
@@ -130,6 +114,30 @@ date: ...
 tags: security
 lang: ...
 ```
+
+### Notes for maintainers
+
+#### Branches and merging
+
+**Use feature branches.**
+
+Preview your changes before merging (`bundle exec rake preview`).
+
+Do never merge the modified master branch into your feature branch.
+Merge your feature branch into master (possibly after rebasing it onto
+master).
+
+And remember to always fetch the most recent changes from the remote
+master branch before merging.
+
+If you are not sure about your changes, you can also push your feature
+branch and open a pull request for discussion.
+
+#### Issues and pull requests
+
+When reviewing issues or pull requests, maintainers should examine whether
+the reported problem applies to their language only, or to all translations,
+or also to the `en` or `ja` versions, and act accordingly.
 
 #### How to get analytics account.
 

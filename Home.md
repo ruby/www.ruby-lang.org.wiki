@@ -50,9 +50,9 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 
 Examples:
 
-* `"Fix code example on About page (en)"`
-* `"Translate latest news posts (de)"`
-* `Fix typo (zh_tw)`
+* `"Fix code example on About page (en)."`
+* `"Translate latest news posts (de)."`
+* `"Fix a typo in download page (zh_tw)."`
 
 ### Corrections on translated site
 

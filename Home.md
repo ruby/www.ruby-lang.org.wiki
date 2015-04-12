@@ -52,7 +52,7 @@ Examples:
 
 * `"Fix code example on About page (en)"`
 * `"Translate latest news posts (de)"`
-* `Fix typo`
+* `Fix typo (zh_tw)`
 
 ### Corrections on translated site
 

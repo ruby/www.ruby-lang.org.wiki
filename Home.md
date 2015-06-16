@@ -43,10 +43,13 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 ### Commits and commit messages
 
 * Always use **feature branches**, never commit to `master` directly.
+* Never merge master or other branches into your feature branch.
 * Make commits of logical units. Feel free to use `git commit --amend` and repush to fix open pull requests. 
 * Commit messages **must** be **in English**.
-* They should be **short and descriptive**. Reasoning or comments do not belong there.
+* They should be **short and descriptive**. Reasoning or comments do not belong there. Also, tiny changes (like fixed typos) do not need long explanations.
 * The **affected translation** should be mentioned in the commit message (especially true for news posts).
+* Try to follow "50/72 formatting"
+  (first line: 50 characters or less, remaining text: wrapped at 72 characters).
 
 Examples:
 

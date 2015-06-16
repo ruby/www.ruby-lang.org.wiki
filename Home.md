@@ -44,15 +44,15 @@ If you plan to perform regular and/or large-scale edits, **you may want to clone
 
 * Always use **feature branches**, never commit to `master` directly.
 * Make commits of logical units. Feel free to use `git commit --amend` and repush to fix open pull requests. 
-* Commit messages **must** be in English.
-* They **should** be short and descriptive. Reasoning or comments do not belong there.
-* The affected translation **should** be mentioned in the commit message (especially true for news).
+* Commit messages **must** be **in English**.
+* They should be **short and descriptive**. Reasoning or comments do not belong there.
+* The **affected translation** should be mentioned in the commit message (especially true for news posts).
 
 Examples:
 
 * `"Fix code example on About page (en)"`
 * `"Translate latest news posts (de)"`
-* `Fix typo`
+* `"Fix typos (zh_cn)"`
 
 ### Corrections on translated site
 

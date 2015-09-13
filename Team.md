@@ -13,6 +13,7 @@ They will most likely be the ones reviewing the localized pull-requests from reg
 **This is a long-run position**. If you think you would be a good fit for the job, please read "[[Become a maintainer]]" and apply.
 
 * `bg` (Bulgarian):
+  [gmitrev](https://github.com/gmitrev),
   [mytrile](https://github.com/mytrile)
 * `de` (German):
   [bovi](https://github.com/bovi),

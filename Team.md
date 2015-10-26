@@ -23,7 +23,6 @@ They will most likely be the ones reviewing the localized pull-requests from reg
 * `es` (Spanish):
   [dabit](https://github.com/dabit),
   [vic](https://github.com/vic),
-  [hagarelvikingo](https://github.com/hagarelvikingo),
   [soveran](https://github.com/soveran)
 * `fr` (French):
   [chikamichi](https://github.com/chikamichi),

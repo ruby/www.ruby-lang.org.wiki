@@ -1,4 +1,4 @@
-It is a two-head environment:
+ruby-lang.org leverages a two-head environment:
 
 * the "pre-prod" (staging) environment is https://staging.ruby-lang.org
 * the production server is https://www.ruby-lang.org

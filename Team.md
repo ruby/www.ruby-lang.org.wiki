@@ -41,6 +41,7 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [sorah](https://github.com/sorah)
 * `zh_cn` (Simplified Chinese):
   [AndorChen](https://github.com/andorchen),
+  [hlcfan](https://github.com/hlcfan),
   [bovi](https://github.com/bovi),
   [yukang](https://github.com/chenyukang)
 

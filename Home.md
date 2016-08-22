@@ -57,7 +57,7 @@ Examples:
 * `"Translate latest news posts (de)"`
 * `"Fix typos (zh_cn)"`
 
-### Corrections on translated site
+### Corrections on translated sites
 
 "Translated site" means, a version other than the mainstream English one.
 
@@ -66,6 +66,22 @@ When you find an error on a translated site that is not language specific
 or pull request for the English site, that will essentially serve as the
 "master" issue for the various translations. Using checkboxes for languages
 and notifying lang maintainers is a good way to go.
+
+### Markdown, Link References, ...
+
+* The **markdown** on translated sites should be kept as close as possible
+  to the English site.
+
+* **Named link references**: when links are removed or added to a page,
+  the existing link numbers should _not_ be updated
+  (in order to create a gapless sequence of numbers);
+  this makes diffs between commits and also between the English
+  and translated, not yet updated pages much more easier to read.
+
+  For new links, short **descriptive names** are much preferred over numbers.
+
+  _(The link numbers originate from the migration of the site to Jekyll,
+    where they were automatically created.)_
 
 ### Notes for translators
 

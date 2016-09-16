@@ -1,6 +1,6 @@
 ruby-lang.org leverages a two-head environment:
 
-* the "pre-prod" (staging) environment is https://staging.ruby-lang.org
+* the "pre-prod" (staging) environment is https://staging-ruby-lang.herokuapp.com
 * the production server is https://www.ruby-lang.org
 
 The staging environment runs on the same hardware (same bay!) as the production.

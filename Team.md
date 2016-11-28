@@ -30,7 +30,8 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [nono](https://github.com/nono),
   [chatgris](https://github.com/chatgris)
 * `id` (Bahasa Indonesia)
-  [gozali](https://github.com/gozali)
+  [gozali](https://github.com/gozali),
+  [meisyal](https://github.com/meisyal)
 * `it` (Italian):
   [alepore](https://github.com/alepore),
   [kennyadsl](https://github.com/kennyadsl),

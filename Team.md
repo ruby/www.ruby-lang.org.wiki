@@ -42,7 +42,7 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [makimoto](https://github.com/makimoto),
   [sorah](https://github.com/sorah)
 * `tr` (Turkish):
-  [ismailarilik](https://github.com/ismailarilik)
+  [ismailarilik](https://github.com/ismailarilik),
   [enderahmetyurt](https://github.com/enderahmetyurt)
 * `zh_cn` (Simplified Chinese):
   [AndorChen](https://github.com/andorchen),

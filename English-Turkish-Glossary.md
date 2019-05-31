@@ -7,18 +7,18 @@ If you want to discuss, just open an issue and mention @ruby/www-ruby-lang-org-i
 English		| Turkish		
 ----------------|-----------------------
 Inspect		| Gözlem
-Thread		| İş parçacığı
 Process		| İşlem
+Thread		| İş parçacığı
 
 ## VCS Related
 
 English		| Turkish		
 ----------------|-----------------------
-Commit		| İşleme
-Repository	| Depo
 Branch		| Dal
-Pull request	| Çekme isteği
+Commit		| İşleme
 Merge		| Birleştirme
+Pull request	| Çekme isteği
+Repository	| Depo
 
 ## Code Related
 

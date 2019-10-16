@@ -24,4 +24,5 @@ Repository	| Depo
 
 English		| Turkish		
 ----------------|-----------------------
+Literal         | Kalıp
 String		| Karakter dizisi

@@ -143,7 +143,7 @@ lang: ...
 
 **Use feature branches.**
 
-Preview your changes before merging (`bundle exec rake preview`).
+Preview your changes before merging (follow the instruction on the README).
 
 Do never merge the modified master branch into your feature branch.
 Merge your feature branch into master (possibly after rebasing it onto

@@ -24,6 +24,7 @@ Pull request	| Çekme isteği
 Push		| İtme
 Repository	| Depo
 Revision	| Revizyon
+Trunk		| Gövde
 
 ## Code Related
 

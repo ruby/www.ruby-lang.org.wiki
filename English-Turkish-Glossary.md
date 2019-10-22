@@ -16,6 +16,7 @@ English		| Turkish
 ----------------|-----------------------
 Branch		| Dal
 Commit		| İşleme
+Committer	| İşleyici
 Merge		| Birleştirme
 Pull		| Çekme
 Pull request	| Çekme isteği

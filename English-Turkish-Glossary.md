@@ -19,6 +19,7 @@ Commit		| İşleme
 Merge		| Birleştirme
 Pull request	| Çekme isteği
 Repository	| Depo
+Revision	| Revizyon
 
 ## Code Related
 

@@ -17,7 +17,9 @@ English		| Turkish
 Branch		| Dal
 Commit		| İşleme
 Merge		| Birleştirme
+Pull		| Çekme
 Pull request	| Çekme isteği
+Push		| İtme
 Repository	| Depo
 Revision	| Revizyon
 

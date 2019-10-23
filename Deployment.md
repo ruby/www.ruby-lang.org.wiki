@@ -12,7 +12,7 @@ Deploying www.ruby-lang.org is achieved by any [editorial team](Team)'s member, 
 git push heroku  # makes it live!
 ```
 
-Promote staging to production:
+Or promote staging to production by [Heroku Pipelines](https://devcenter.heroku.com/articles/pipelines#promoting-from-the-heroku-cli):
 
 ```sh
 git remote add staging https://git.heroku.com/staging-ruby-lang.git

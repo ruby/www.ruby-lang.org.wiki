@@ -11,3 +11,10 @@ Deploying www.ruby-lang.org is achieved by any [editorial team](Team)'s member, 
 ``` sh
 git push heroku  # makes it live!
 ```
+
+Promote staging to production:
+
+```sh
+git remote add staging https://git.heroku.com/staging-ruby-lang.git
+heroku pipelines:promote -r staging -t www-ruby-lang
+```

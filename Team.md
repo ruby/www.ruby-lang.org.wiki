@@ -49,6 +49,9 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [hlcfan](https://github.com/hlcfan),
   [bovi](https://github.com/bovi),
   [yukang](https://github.com/chenyukang)
+* `zh_tw` (Traditional Chinese):
+  [Juanito Fatas](https://github.com/JuanitoFatas),
+  [Vincent Lin](https://github.com/bugtender)
 
 Some one-man teams are operational, for their maintainers are very active, but any help welcomed:
 
@@ -60,8 +63,6 @@ Some one-man teams are operational, for their maintainers are very active, but a
   [gazay](https://github.com/gazay)
 * `vi` (Vietnamese):
   [joneslee85](https://github.com/joneslee85)
-* `zh_tw` (Traditional Chinese):
-  [Juanito Fatas](https://github.com/JuanitoFatas)
 
 ## Editorial team
 

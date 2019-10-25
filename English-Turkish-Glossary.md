@@ -28,7 +28,8 @@ Trunk		| Gövde
 
 ## Code Related
 
-English		| Turkish		
-----------------|-----------------------
-Literal         | Kalıp
-String		| Karakter dizisi
+English			| Turkish		
+------------------------|-----------------------
+Floating point number	| Kayan noktalı sayı 
+Literal			| Kalıp
+String			| Karakter dizisi

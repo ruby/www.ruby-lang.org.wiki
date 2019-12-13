@@ -6,7 +6,8 @@ If you want to discuss, just open an issue and mention @ruby/www-ruby-lang-org-i
 
 English		| Turkish		
 ----------------|-----------------------
-Inspect		| Gözlem, Gözle
+Inspect		| Gözle
+Inspection	| Gözlem
 Parse		| Ayrıştırmak
 Parser		| Ayrıştırıcı
 Process		| İşlem, İşle

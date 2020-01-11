@@ -4,7 +4,7 @@
 absent operator | operador ausente 	| 
 backport        | retro-portar          | http://aprendiendo.pasosdejesus.org/?id=AdJ+5.7p3+-+Aprendiendo+de+Jesus+5.7p3
 built-in methodo| método incorporado	| 
-keyword argument | argumento con palabra clave | insipirado en http://muthukadan.net/docs/zca-es.html 
+keyword argument | argumento de palabra clave | insipirado en http://muthukadan.net/docs/zca-es.html 
 Lazy Proc allocation			| Localización diferida de Proc | https://es.wikipedia.org/wiki/Lazy_loading 
 yield 		| ceder 		| https://www.linguee.es/espanol-ingles/search?source=auto&query=yield 
 tainted objet   | objeto contaminado    | 

@@ -25,6 +25,7 @@ They will most likely be the ones reviewing the localized pull-requests from reg
   [vic](https://github.com/vic),
   [soveran](https://github.com/soveran),
   [gfvcastro](https://github.com/gfvcastro)
+  [vtamara](https://github.com/vtamara)
 * `fr` (French):
   [chikamichi](https://github.com/chikamichi),
   [nono](https://github.com/nono),

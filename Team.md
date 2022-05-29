@@ -67,7 +67,7 @@ Some one-man teams are operational, for their maintainers are very active, but a
 
 ## Editorial team
 
-A few [members of the Ruby organization](https://github.com/ruby?tab=members) on GitHub have both full Read+Write access to this repository *and* SSH access to the production server:
+A few [members of the Ruby organization](https://github.com/orgs/ruby/people) on GitHub have both full Read+Write access to this repository *and* SSH access to the production server:
 
 * [hsbt](https://github.com/hsbt) (Hiroshi Shibata, Japan)
 * [JEG2](https://github.com/JEG2) (James Edward Gray II, United States)
